@@ -1,0 +1,1 @@
+{ "name": "Needora Feedback", "short_name": "Needora Feedback", "start_url": "/", "scope": "/", "display": "standalone", "background_color": "#FFFFFF", "theme_color": "#0B7268", "icons": [{ "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }] }
